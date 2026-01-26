@@ -1,4 +1,5 @@
 # 🎬 NetflixLens – Content Trends Python Analysis
+![Background Image](https://github.com/MadhurDwivedi/NetflixLens-Content_Trends_Python_Analysis/blob/main/Background%20Image.jpg)
 ## 📌 Project Objective
 The objective of this project is to analyze Netflix movie content data to identify genre popularity, audience preferences, content trends, and release patterns using Python-based exploratory data analysis.
 
